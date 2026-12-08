@@ -8,7 +8,7 @@ version = "0.1.0"
 description = "Answer platform questions from a folder of runbooks, with citations."
 readme = "README.md"
 requires-python = ">=3.10"
-license = { text = "MIT" }
+license = "MIT"
 dependencies = []
 
 [project.optional-dependencies]
