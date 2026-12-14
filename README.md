@@ -44,7 +44,8 @@ in `runbook_assistant/index.py` expands a question before scoring:
 as certificate, and "oomkilled" also counts as memory and killed. Expanded
 words count less than the words in the question itself (a quarter for near
 words, a half for short forms), so a section written in the words of the
-question still ranks first.
+question still ranks first. The reasoning behind the ranking and the map is
+recorded in [ADR 0001](docs/adr/0001-bm25-synonym-retrieval.md).
 
 ## Quick start
 
